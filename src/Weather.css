@@ -1,0 +1,11 @@
+.weather{
+    background-image: url(assets/bgcloud.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.box{
+    box-shadow: 1px 1px 5px 5px rgba(255, 255, 255, 0.486);
+}
+.temp{
+font-size: 1.5em;
+}
